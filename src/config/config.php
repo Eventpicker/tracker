@@ -79,6 +79,12 @@ return [
     'log_enabled' => false,
 
     /*
+     * Log time for every single access?
+     *
+     */
+    'log_time_enabled' => false,
+
+    /*
      * Log artisan commands?
      */
     'console_log_enabled' => false,
